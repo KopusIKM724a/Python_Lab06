@@ -1,0 +1,2 @@
+sensor_id,timestamp,temperature,humidity,pressure,pressure_trend
+Sensor-01,2026-12-26T19:00,20.5,65.0,750.0,2.5
